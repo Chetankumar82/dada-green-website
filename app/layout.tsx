@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Dada Green E-Mobility",
   },
   description:
-    "Dada Green E-Mobility LLP delivers end-to-end electric bus fleet operations, dedicated Maintenance Manpower Service, depot management, and trained driver deployment across India.",
+    "Clean Energy. Smart Mobility. Dada Green E-Mobility LLP (LLPIN: ABA-9928) delivers end-to-end electric bus fleet operations, dedicated Maintenance Manpower Service, depot management, and trained driver deployment across 12+ branches in India.",
   keywords: [
     "Dada Green E-Mobility",
     "Electric Bus Operations India",

@@ -43,10 +43,10 @@ const keyPillars = [
   {
     number: "03",
     icon: Building2,
-    title: "Multi-City Operations Footprint",
-    stat: "8+ Depot Hubs",
+    title: "12+ Multi-City Branch Network",
+    stat: "12+ Branch Hubs",
     description:
-      "Active, running projects across Gujarat (Mansa, Gandhinagar, Ahmedabad, Surat) and Maharashtra (Nagpur, Amravati, Chandrapur).",
+      "Active operational branches across Gujarat (Ahmedabad, Vadodara, Rajkot, Jamnagar, Junagadh, Morbi, Somnath, SOU) and Maharashtra (Nagpur, Amravati, Chandrapur, Bhandara).",
     bullets: [
       "Established regional depot facilities",
       "Fast deployment across new transit corridors",
@@ -55,22 +55,22 @@ const keyPillars = [
   {
     number: "04",
     icon: Clock3,
-    title: "24×7 Operational & Breakdown SLA",
+    title: "SOP-Based 24×7 Operational Support",
     stat: "24×7 SLA Support",
     description:
-      "Round-the-clock shift coverage with night-shift preventive maintenance, mobile breakdown vans, and guaranteed turnaround times.",
+      "Standard Operating Procedure (SOP)-driven execution with night-shift preventive maintenance, transparent MIS reporting, and rapid breakdown turnaround.",
     bullets: [
-      "Dedicated night-shift servicing teams",
-      "Rapid roadside emergency recovery",
+      "Dedicated operations & supervisor support",
+      "Transparent daily MIS & uptime reporting",
     ],
   },
   {
     number: "05",
     icon: Wrench,
-    title: "End-to-End Manpower Management",
+    title: "Quick Manpower Mobilization",
     stat: "100% Roster Delivery",
     description:
-      "Complete human resources management covering recruitment, background vetting, shift rostering, uniform provision, and employee welfare.",
+      "Rapid deployment and end-to-end human resources management covering recruitment, vetting, shift rostering, compliance, and employee welfare.",
     bullets: [
       "Zero driver absenteeism buffer system",
       "Full statutory PF, ESIC & wage compliance",

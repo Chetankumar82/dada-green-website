@@ -110,15 +110,15 @@ export default function ProjectsPage() {
               className="rounded-3xl bg-white p-5 sm:p-6 border border-emerald-200/90 shadow-sm transition hover:border-emerald-300 hover:shadow-md"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">Depot Hubs</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">Branch Network</span>
                 <Building2 size={18} className="text-emerald-600" />
               </div>
               <div className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950">
-                <CountUp end={8} duration={1.5} enableScrollSpy />
-                <span className="text-emerald-700">+ Hubs</span>
+                <CountUp end={12} duration={1.5} enableScrollSpy />
+                <span className="text-emerald-700">+ Cities</span>
               </div>
               <div className="mt-1 text-xs font-medium text-slate-600">
-                Active operational facilities
+                Branches across GJ &amp; MH
               </div>
             </motion.div>
 
@@ -230,12 +230,12 @@ export default function ProjectsPage() {
                       </div>
 
                       {/* Location Badge on Image */}
-                      <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white">
-                        <div className="flex items-center gap-1 text-xs font-bold text-emerald-300">
-                          <MapPin size={13} />
-                          <span>{project.city}, {project.state}</span>
+                      <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between gap-2 text-white">
+                        <div className="flex items-center gap-1 text-xs font-bold text-emerald-300 truncate">
+                          <MapPin size={13} className="shrink-0" />
+                          <span className="truncate">{project.city}, {project.state}</span>
                         </div>
-                        <span className="text-[11px] font-semibold text-white/90 bg-white/15 backdrop-blur-md px-2.5 py-0.5 rounded-full">
+                        <span className="text-[11px] font-semibold text-white/90 bg-white/15 backdrop-blur-md px-2.5 py-0.5 rounded-full shrink-0 max-w-[48%] truncate">
                           {project.client}
                         </span>
                       </div>

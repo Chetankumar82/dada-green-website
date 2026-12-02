@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Us & Leadership Team | Gujarat & Maharashtra Depot Network",
   description:
-    "Learn about Dada Green E-Mobility LLP, our co-founders Mrs. Rinaben Chaudhari & Mr. Ajaybhai Chaudhari, our 1000+ workforce, and our operational depots across Gujarat & Maharashtra.",
+    "Learn about Dada Green E-Mobility LLP (LLPIN: ABA-9928), partners Mrs. Rinaben Chaudhari, Mr. Ajaybhai Chaudhari & Mr. Dineshbhai Chaudhari, our 12+ operational branches, and 71 Lakh+ Green Kms impact.",
   keywords: [
     "About Dada Green E-Mobility",
     "Rinaben Chaudhari",

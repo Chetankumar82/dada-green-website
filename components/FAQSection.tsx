@@ -19,12 +19,12 @@ const faqs = [
   {
     question: "Which companies and partners does Dada Green work with?",
     answer:
-      "We work with industry leaders including Olectra, Evey Trans, GSRTC, and Varde Mobility to support EV fleet operations, maintenance manpower, and sustainable transit projects.",
+      "We partner with industry leaders and state transport undertakings including Olectra Greentech Ltd, Evey Trans Pvt Ltd, GSRTC, MSRTC, and VerdeMobility to support EV fleet operations, maintenance manpower, and sustainable transit projects.",
   },
   {
     question: "Where is Dada Green E-Mobility located and what regions do you serve?",
     answer:
-      "Our headquarters is located at 13, Srinath Arcade, Mansa-Gandhinagar Road, Mansa, Near Hyundai Showroom, Gujarat. Our operations and crew presence span transit hubs across Gujarat and Maharashtra, including Mansa, Ahmedabad, Gandhinagar, Surat, Nagpur, Amravati, Chandrapur, and surrounding regions.",
+      "Our corporate office is at 13, Srinath Arcade, Mansa-Gandhinagar Road, Mansa, Near Hyundai Showroom, Gujarat (Registered Office: 132, Bapupura, Mansa, Gandhinagar - 382845). Our 12+ operational branches span Gujarat (Ahmedabad, Vadodara, Rajkot, Jamnagar, Junagadh, Morbi, Somnath, Statue of Unity - SOU) and Maharashtra (Nagpur, Amravati, Chandrapur, Bhandara).",
   },
   {
     question: "How can transport operators get in touch for operations and manpower support?",

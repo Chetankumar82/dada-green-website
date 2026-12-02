@@ -3,6 +3,7 @@ import TrustedBy from "@/components/TrustedBy";
 import ServicesSection from "@/components/ServicesSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
+import ImpactAndGrowth from "@/components/ImpactAndGrowth";
 import GallerySection from "@/components/GallerySection";
 import FloatingContact from "@/components/FloatingContact";
 
@@ -12,7 +13,7 @@ export default function Home() {
       {/* 1. Split Hero with Live Telemetry Card */}
       <Hero />
 
-      {/* 2. Enterprise Partners Validation Strip (Olectra, Evey Trans, GSRTC, Varde Mobility) */}
+      {/* 2. Enterprise Partners Validation Strip (Olectra, Evey Trans, GSRTC, MSRTC, VerdeMobility) */}
       <TrustedBy />
 
       {/* 3. Core Capabilities & Services Bento Grid */}
@@ -24,10 +25,13 @@ export default function Home() {
       {/* 5. Why Choose Dada Green (Strategic Pillars & Statutory Compliance) */}
       <WhyChooseUs />
 
-      {/* 6. On-Ground Fleet Moments Showcase (Clean Auto-Playing Slider) */}
+      {/* 6. Environmental Impact & Annual Turnover Growth */}
+      <ImpactAndGrowth />
+
+      {/* 7. On-Ground Fleet Moments Showcase (Clean Auto-Playing Slider) */}
       <GallerySection />
 
-      {/* 7. Floating Quick Contact Widget */}
+      {/* 8. Floating Quick Contact Widget */}
       <FloatingContact />
     </main>
   );

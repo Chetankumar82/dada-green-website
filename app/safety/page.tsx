@@ -227,6 +227,49 @@ export default function SafetyPage() {
       </section>
 
       {/* =========================================================
+          STATUTORY REGISTRATION & CORPORATE CREDENTIALS
+      ========================================================= */}
+      <section className="bg-[#edf7f1] py-14 sm:py-16 border-t border-emerald-200/80">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-3xl bg-white p-6 sm:p-8 border border-emerald-200/90 shadow-sm">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-5 border-b border-emerald-100">
+              <div>
+                <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-900">
+                  <FileText size={13} className="text-emerald-700" />
+                  <span>MCA &amp; Tax Registration</span>
+                </div>
+                <h2 className="mt-2.5 text-xl sm:text-2xl font-bold text-slate-950">
+                  Official Corporate Compliance Record
+                </h2>
+              </div>
+              <span className="self-start sm:self-auto rounded-full bg-emerald-50 border border-emerald-200 px-3.5 py-1 text-xs font-bold text-emerald-800">
+                Inc. 12 May 2022 • Form 16 Verified
+              </span>
+            </div>
+
+            <div className="mt-5 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 text-xs sm:text-sm">
+              <div className="rounded-2xl bg-[#f7fcf9] p-4 border border-emerald-100">
+                <span className="block text-[11px] font-bold uppercase tracking-wider text-emerald-800">LLPIN</span>
+                <strong className="mt-1 block text-slate-950 font-bold">ABA-9928</strong>
+              </div>
+              <div className="rounded-2xl bg-[#f7fcf9] p-4 border border-emerald-100">
+                <span className="block text-[11px] font-bold uppercase tracking-wider text-emerald-800">GSTIN</span>
+                <strong className="mt-1 block text-slate-950 font-bold break-all">24AATFD7970K1ZQ</strong>
+              </div>
+              <div className="rounded-2xl bg-[#f7fcf9] p-4 border border-emerald-100">
+                <span className="block text-[11px] font-bold uppercase tracking-wider text-emerald-800">PAN</span>
+                <strong className="mt-1 block text-slate-950 font-bold">AATFD7970K</strong>
+              </div>
+              <div className="rounded-2xl bg-[#f7fcf9] p-4 border border-emerald-100">
+                <span className="block text-[11px] font-bold uppercase tracking-wider text-emerald-800">TAN</span>
+                <strong className="mt-1 block text-slate-950 font-bold">AHMD14027G</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
           BOTTOM LIGHT GREEN CTA
       ========================================================= */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#e7f6ec] via-[#f0faf3] to-[#f3fbf6] py-16 sm:py-20 border-t border-emerald-200/70">

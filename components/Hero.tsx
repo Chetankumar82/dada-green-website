@@ -24,7 +24,7 @@ export default function Hero() {
             {/* Pill Badge */}
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-100/90 px-4 py-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-900 shadow-sm">
               <Leaf size={14} className="text-emerald-700 shrink-0" />
-              <span>Electric Bus Operations & Maintenance</span>
+              <span>Clean Energy. Smart Mobility.</span>
             </div>
 
             {/* Main Headline */}
@@ -97,10 +97,10 @@ export default function Hero() {
                 </div>
                 <div>
                   <h2 className="text-lg font-bold text-slate-950 leading-tight">
-                    Dada Green E-Mobility
+                    Dada Green E-Mobility LLP
                   </h2>
                   <p className="text-xs font-medium text-emerald-700 mt-0.5">
-                    Sustainable Electric Mobility Solutions
+                    Clean Energy. Smart Mobility. • Est. 2022
                   </p>
                 </div>
               </div>

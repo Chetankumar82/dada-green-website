@@ -213,7 +213,7 @@ export default function CareersPage() {
             </div>
 
             <div className="rounded-3xl bg-white p-5 border border-emerald-200/90 shadow-sm">
-              <div className="text-2xl sm:text-3xl font-extrabold text-emerald-700">8+ Hubs</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-emerald-700">12+ Hubs</div>
               <div className="text-xs font-semibold text-slate-600 mt-1">Gujarat & Maharashtra</div>
             </div>
 

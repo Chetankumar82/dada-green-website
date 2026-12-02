@@ -26,40 +26,40 @@ const detailedServices = [
     title: "Electric Bus Operations",
     badge: "Flagship Service",
     description:
-      "End-to-end management of daily electric bus schedules, route execution, timetable adherence, passenger transit safety, and real-time fleet coordination.",
+      "End-to-end fleet operations, route execution, daily timetable scheduling, and continuous operational performance monitoring.",
     features: [
-      "Daily Route Execution & Timetable Management",
-      "Driver Roster & Shift Coordination",
-      "Real-time GPS Tracking & Telemetry Monitoring",
-      "Passenger Safety Protocols & Punctuality Control",
+      "End-to-End Fleet Operations & Dispatch",
+      "Route Execution & Daily Scheduling",
+      "Real-Time Performance & Utilization Monitoring",
+      "Passenger Safety & Punctuality Control",
     ],
   },
   {
     number: "02",
     icon: Wrench,
-    title: "Maintenance Manpower Service",
+    title: "Maintenance Manpower & Fleet Mgmt",
     highlight: true,
     description:
-      "Specialized mechanical and electrical engineers, certified workshop technicians, and preventive maintenance manpower dedicated to maximizing fleet uptime.",
+      "Specialized mechanical and electrical engineers, certified workshop technicians, vehicle utilization oversight, and breakdown coordination.",
     features: [
-      "Routine & Preventive Maintenance Schedules",
-      "Battery Diagnostic & Powertrain Checks",
-      "Depot Workshop & Bay Technical Upkeep",
-      "24×7 Night-Shift Servicing & Breakdown Response",
+      "Fleet Monitoring & Vehicle Utilization",
+      "Breakdown Coordination & 24×7 Recovery",
+      "Daily Operational & MIS Reporting",
+      "Battery Diagnostic & Preventive Maintenance",
     ],
-    trustedNote: "Trusted by Olectra, Evey Trans, GSRTC, and Varde Mobility",
+    trustedNote: "Trusted by Olectra, Evey Trans, GSRTC, MSRTC & VerdeMobility",
   },
   {
     number: "03",
     icon: Users,
-    title: "Driver & Crew Deployment",
+    title: "Driver Deployment & Supervision",
     description:
-      "Certified EV bus drivers trained in regenerative braking, passenger safety protocols, defensive driving, and continuous roster management.",
+      "Experienced and trained EV bus drivers with structured roster management, attendance monitoring, and supervisor deployment.",
     features: [
-      "Comprehensive Driver Vetting & Background Checks",
-      "EV Regenerative Braking & Eco-Driving Training",
-      "Biometric Attendance & Shift Compliance",
-      "Zero-Accident Safety Culture & Refresher Programs",
+      "Experienced & Trained EV Bus Drivers",
+      "Driver Roster & Shift Management",
+      "Biometric Attendance & Compliance Monitoring",
+      "Dedicated Field & Operations Supervision",
     ],
   },
   {
@@ -67,38 +67,38 @@ const detailedServices = [
     icon: Building2,
     title: "Depot Management",
     description:
-      "Complete depot operations including organized bus parking bay allocation, infrastructure coordination, security protocols, and workshop flow management.",
+      "Complete depot operations including organized bus parking management, charging bay coordination, and round-the-clock depot supervision.",
     features: [
-      "Depot Parking & Bay Allocation Management",
-      "Workshop & Spare Parts Inventory Oversight",
-      "Depot Security, Cleanliness & Asset Safety",
-      "Turnaround Time (TAT) Optimization for Morning Rollouts",
+      "Complete Depot Operations Execution",
+      "Organized Bus Parking Management",
+      "Charging Bay Coordination & Turnaround",
+      "24×7 Depot Supervision & Asset Security",
     ],
   },
   {
     number: "05",
     icon: Cable,
-    title: "Charging Operations & Energy Support",
+    title: "Charging Operations",
     description:
-      "High-power DC fast-charging schedule planning, charger utilization monitoring, power substation safety, and energy optimization.",
+      "Structured charging schedule planning, charger utilization monitoring, and energy management support for heavy commercial EV fleets.",
     features: [
-      "Overnight & Opportunity Charging Coordination",
+      "Charging Schedule Planning & Slot Allocation",
       "DC Fast Charger Utilization Monitoring",
-      "Power Load Balancing & Transformer Safety",
-      "Charge Status Logging & Daily Energy Audits",
+      "Energy Management & Load Support",
+      "Daily State-of-Charge (SoC) Audits",
     ],
   },
   {
     number: "06",
     icon: Clock,
-    title: "24×7 Operations & Rapid Support",
+    title: "24×7 Support & MIS Reporting",
     description:
-      "Round-the-clock on-ground operations command, emergency breakdown assistance, statutory compliance, and transparent MIS reporting.",
+      "Round-the-clock operations supervision, emergency breakdown response, statutory compliance, and transparent daily MIS reporting.",
     features: [
-      "24×7 Dedicated Operations Helpline & Quick Response",
-      "On-Road Emergency Breakdown Assistance",
-      "Daily Operational MIS & Analytics Dashboards",
-      "Regulatory & Transport Authority Compliance",
+      "24×7 Operational Support Command",
+      "Transparent Daily & Monthly MIS Reporting",
+      "Maximum Fleet Availability Commitment",
+      "SOP-Based Regulatory & Safety Compliance",
     ],
   },
 ];
@@ -106,23 +106,28 @@ const detailedServices = [
 const processSteps = [
   {
     step: "01",
-    title: "Requirement & SLA Formulation",
-    description: "Assessing fleet size, route density, depot infrastructure, and required manpower schedules.",
+    title: "Schedule & Resource Plan",
+    description: "Create detailed operational schedules, manpower allocations, and depot resource plans tailored to route SLAs.",
   },
   {
     step: "02",
-    title: "Trained Team Mobilization",
-    description: "Deploying certified EV drivers, specialized maintenance technicians, and field supervisors.",
+    title: "Communicate to All Team Members",
+    description: "Align drivers, supervisors, charging staff, and maintenance engineers on SOPs and shift targets.",
   },
   {
     step: "03",
-    title: "SOP-Driven Daily Execution",
-    description: "Managing morning rollouts, daily route schedules, battery charging bays, and preventive depot checks.",
+    title: "Track Progress & Fine-Tune Deviations",
+    description: "Monitor daily KPIs via MIS reporting and immediately adjust rosters or routes to eliminate deviations.",
   },
   {
     step: "04",
-    title: "MIS Analytics & 24×7 Continuity",
-    description: "Delivering daily operational telemetry, mileage tracking, uptime reports, and rapid emergency support.",
+    title: "Supervise Quality of Work Done",
+    description: "Conduct close on-ground supervision of preventive maintenance, safety compliance, and dispatch quality.",
+  },
+  {
+    step: "05",
+    title: "Complete & Commission on Time",
+    description: "Ensure timely project commissioning, maximum fleet availability, and long-term operational reliability.",
   },
 ];
 
@@ -347,7 +352,7 @@ export default function ServicesPage() {
           >
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-100/90 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-emerald-900 shadow-sm">
               <ClipboardList size={13} className="text-emerald-700" />
-              <span>Operational Execution</span>
+              <span>Project Management Lifecycle</span>
             </div>
 
             <h2 className="mt-4 text-3xl sm:text-4xl font-bold tracking-tight text-slate-950">
@@ -355,11 +360,11 @@ export default function ServicesPage() {
             </h2>
 
             <p className="mt-3 text-base text-slate-600">
-              A structured, SOP-driven process ensuring timely mobilization, high fleet availability, and disciplined daily execution.
+              Our 5-stage SOP-driven project management workflow ensures timely commissioning, quality supervision, and maximum fleet availability.
             </p>
           </motion.div>
 
-          <div className="mt-12 sm:mt-16 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 sm:gap-6">
+          <div className="mt-12 sm:mt-16 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5 sm:gap-5">
             {processSteps.map((step, index) => (
               <motion.div
                 key={step.step}

@@ -5,23 +5,28 @@ import { motion } from "framer-motion";
 
 const partners = [
   {
-    name: "Olectra",
+    name: "Olectra Greentech",
     description: "Electric Bus & Heavy Mobility Leader",
-    tag: "EV Partner",
+    tag: "OEM Partner",
   },
   {
-    name: "Evey Trans",
+    name: "Evey Trans Pvt Ltd",
     description: "Green Transportation & Transit Operations",
     tag: "Transit Partner",
   },
   {
     name: "GSRTC",
-    description: "State Road Transport Corporation Operations",
-    tag: "Public Transit",
+    description: "Gujarat State Road Transport Corporation",
+    tag: "State Transit",
   },
   {
-    name: "Varde Mobility",
-    description: "Electric Mobility Solutions",
+    name: "MSRTC",
+    description: "Maharashtra State Road Transport Corporation",
+    tag: "State Transit",
+  },
+  {
+    name: "VerdeMobility",
+    description: "EV Charging & Electric Mobility Solutions",
     tag: "Mobility Partner",
   },
 ];
@@ -54,7 +59,7 @@ export default function TrustedBy() {
         </motion.div>
 
         {/* Partners Grid */}
-        <div className="mt-8 sm:mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <div className="mt-8 sm:mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-5">
           {partners.map((partner, index) => (
             <motion.div
               key={partner.name}

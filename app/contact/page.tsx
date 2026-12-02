@@ -159,15 +159,24 @@ export default function ContactPage() {
 
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-                      Headquarters Office
+                      Corporate &amp; Registered Offices
                     </p>
                     <div className="mt-1 text-sm sm:text-base font-semibold leading-relaxed text-slate-900 group-hover:text-emerald-800 transition-colors">
                       <strong className="block text-base font-bold text-slate-950">Dada Green E-Mobility LLP</strong>
-                      13, Srinath Arcade Mansa- Gandhinagar Road,
+                      13, Srinath Arcade, Mansa-Gandhinagar Road,
                       <br />
-                      Mansa, Near Hyundai Showroom,
-                      <br />
-                      Gujarat, India
+                      Mansa, Near Hyundai Showroom, Gujarat.
+                    </div>
+                    <div className="mt-2.5 pt-2.5 border-t border-emerald-100 text-xs text-slate-600 space-y-1">
+                      <p>
+                        <strong className="text-slate-800">Regd. Office:</strong> 132, Bapupura, Mansa, Gandhinagar, Gujarat - 382845
+                      </p>
+                      <p>
+                        <strong className="text-slate-800">Managing Partner:</strong> Mr. Dineshbhai Chaudhari
+                      </p>
+                      <p>
+                        <strong className="text-slate-800">LLPIN:</strong> ABA-9928 &bull; <strong className="text-slate-800">GSTIN:</strong> 24AATFD7970K1ZQ
+                      </p>
                     </div>
                   </div>
                 </a>

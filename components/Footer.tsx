@@ -17,7 +17,7 @@ const serviceLinks = [
   { name: "Depot & Charging Management", href: "/services" },
 ];
 
-const partnerNames = ["Olectra", "Evey Trans", "GSRTC", "Varde Mobility"];
+const partnerNames = ["Olectra", "Evey Trans", "GSRTC", "MSRTC", "VerdeMobility"];
 
 export default function Footer() {
   return (
@@ -149,17 +149,17 @@ export default function Footer() {
         ======================================================= */}
         <div className="mt-8 sm:mt-10 border-t border-emerald-300/70 pt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-600">
           <p>
-            © {new Date().getFullYear()} <strong>Dada Green E-Mobility LLP</strong>. All rights reserved.
+            © {new Date().getFullYear()} <strong>Dada Green E-Mobility LLP</strong> <span className="text-slate-500">(LLPIN: ABA-9928)</span>. All rights reserved.
           </p>
 
           <div className="flex items-center gap-3 text-emerald-900 font-semibold flex-wrap">
             <span className="flex items-center gap-1">
-              <ShieldCheck size={13} className="text-emerald-700" /> Zero-Emission
+              <ShieldCheck size={13} className="text-emerald-700" /> Clean Energy. Smart Mobility.
             </span>
             <span>•</span>
-            <span>1000+ Skilled Workforce</span>
+            <span>1000+ Workforce</span>
             <span>•</span>
-            <span>24×7 Support</span>
+            <span>12+ Branches</span>
           </div>
         </div>
 

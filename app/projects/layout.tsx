@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Our Projects & Current Operations | Electric Bus Fleet Depots",
   description:
-    "Explore Dada Green's active electric bus projects, depot maintenance hubs, and deployed workforce across Gujarat (Mansa, Gandhinagar, Ahmedabad, Surat) and Maharashtra (Nagpur, Amravati, Chandrapur).",
+    "Explore Dada Green's active electric bus projects and 12+ branches across Gujarat (Ahmedabad, Vadodara, Rajkot, Jamnagar, Junagadh, Morbi, Somnath, SOU) and Maharashtra (Nagpur, Amravati, Chandrapur, Bhandara).",
   keywords: [
     "Dada Green Projects",
     "Electric Bus Operations Gujarat",
     "EV Bus Depots Maharashtra",
     "GSRTC EV Bus Operations",
+    "MSRTC Electric Bus Operations",
     "Olectra Evey Trans Project",
     "Nagpur Electric Transit Operations",
     "Depot Maintenance Manpower Projects",

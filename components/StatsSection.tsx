@@ -20,10 +20,10 @@ const keyStats = [
     icon: ShieldCheck,
   },
   {
-    number: 8,
+    number: 12,
     suffix: "+",
-    label: "Operational Transit Hubs",
-    subtext: "Depots across Mansa, Ahmedabad, Surat, Nagpur & expanding",
+    label: "Operational Branches",
+    subtext: "Across Ahmedabad, Vadodara, Rajkot, Jamnagar, Junagadh, Morbi, Somnath, SOU, Nagpur, Amravati, Chandrapur & Bhandara",
     icon: MapPin,
   },
   {

@@ -17,40 +17,40 @@ import { motion } from "framer-motion";
 const servicesList = [
   {
     icon: BusFront,
-    title: "Electric Bus Operations",
+    title: "Electric Bus & Fleet Operations",
     description:
-      "Daily fleet operations, timetable scheduling, route execution, and operational coordination for electric bus transit projects.",
+      "End-to-end fleet operations, daily timetable scheduling, route execution, vehicle utilization, and performance monitoring.",
     badge: "Core Service",
   },
   {
     icon: Wrench,
     title: "Maintenance Manpower Service",
     description:
-      "Dedicated mechanical and electrical technical workforce, workshop supervisors, and skilled personnel ensuring routine and preventive maintenance.",
+      "Dedicated mechanical and electrical technical workforce, operations supervision, and skilled personnel ensuring routine and preventive maintenance.",
   },
   {
     icon: Users,
     title: "Driver & Crew Deployment",
     description:
-      "Trained electric bus drivers, route supervisors, and operations personnel with complete attendance and statutory compliance management.",
+      "Experienced and trained EV bus drivers, roster management, attendance monitoring, and full statutory compliance.",
   },
   {
     icon: Settings2,
     title: "Depot Management",
     description:
-      "Depot supervision, organized bus parking bay coordination, and operational management for efficient depot workflow.",
+      "Complete depot operations, bus parking management, charging coordination, and continuous depot supervision.",
   },
   {
     icon: BatteryCharging,
     title: "Charging Operations",
     description:
-      "Charging schedule coordination, charger utilization monitoring, and energy management support for heavy EV transit.",
+      "Charging schedule planning, charger utilization monitoring, and energy management support for heavy EV transit.",
   },
   {
     icon: Clock,
-    title: "24×7 Operational Support",
+    title: "24×7 Support & MIS Reporting",
     description:
-      "Round-the-clock dedicated operational support, MIS reporting, and emergency coordination to maintain maximum fleet availability.",
+      "Round-the-clock operational supervision, breakdown coordination, and transparent daily operational MIS reporting.",
   },
 ];
 
