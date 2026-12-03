@@ -5,7 +5,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock,
-  ExternalLink,
   Mail,
   MapPin,
   Phone,
@@ -206,56 +205,6 @@ export default function ContactPage() {
               <ContactForm />
             </motion.div>
 
-          </div>
-        </div>
-      </section>
-
-      {/* =========================================================
-          INTERACTIVE GOOGLE MAP CONTAINER
-      ========================================================= */}
-      <section className="bg-[#edf7f1] py-16 sm:py-20 border-t border-emerald-200/80">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8"
-          >
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-100/90 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-emerald-900 shadow-sm">
-                <MapPin size={13} className="text-emerald-700" />
-                <span>Headquarters Map</span>
-              </div>
-
-              <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-slate-950">
-                Find Our Mansa Operations Office
-              </h2>
-
-              <p className="mt-1 text-sm text-slate-600">
-                Located on Mansa-Gandhinagar Road, connecting central Gujarat transit networks.
-              </p>
-            </div>
-
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=13%2C+Srinath+Arcade+Mansa-+Gandhinagar+Road%2C+Mansa%2C+Near+Hyundai+Showroom"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-emerald-300 bg-white px-5 py-2.5 text-xs font-bold text-emerald-800 shadow-xs hover:bg-emerald-50 transition"
-            >
-              <span>Open in Google Maps</span>
-              <ExternalLink size={14} />
-            </a>
-          </motion.div>
-
-          <div className="relative aspect-[16/9] md:aspect-[21/9] w-full overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-xl">
-            <iframe
-              title="Dada Green E-Mobility Mansa Office Location"
-              src="https://maps.google.com/maps?q=13,%20Srinath%20Arcade,%20Mansa-Gandhinagar%20Road,%20Mansa,%20Gujarat&t=&z=15&ie=UTF8&iwloc=&output=embed"
-              className="absolute inset-0 h-full w-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
           </div>
         </div>
       </section>

@@ -41,9 +41,8 @@ export default function Footer() {
                 alt="Dada Green E-Mobility LLP"
                 width={348}
                 height={60}
+                sizes="240px"
                 className="h-10 sm:h-12 w-auto object-contain"
-                priority
-                unoptimized
               />
             </Link>
 

@@ -128,13 +128,13 @@ export default function Navbar() {
             alt="Dada Green E-Mobility LLP"
             width={348}
             height={60}
+            sizes="(max-width: 640px) 170px, 260px"
             className={`w-auto object-contain transition-all duration-300 ${
               isScrolled
                 ? "h-7 sm:h-9 md:h-[40px] max-w-[150px] sm:max-w-[200px] md:max-w-none"
                 : "h-8 sm:h-10 md:h-[46px] max-w-[170px] sm:max-w-[230px] md:max-w-none"
             }`}
             priority
-            unoptimized
           />
         </Link>
 

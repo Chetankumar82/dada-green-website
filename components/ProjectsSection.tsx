@@ -219,10 +219,8 @@ export default function ProjectsSection() {
                         src={activeProject.image}
                         alt={activeProject.name}
                         fill
-                        unoptimized
                         sizes="(max-width: 1024px) 100vw, 700px"
                         className="object-cover"
-                        priority
                       />
                     </motion.div>
                     

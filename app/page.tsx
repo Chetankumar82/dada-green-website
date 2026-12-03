@@ -1,11 +1,13 @@
+import dynamic from "next/dynamic";
 import Hero from "@/components/Hero";
 import TrustedBy from "@/components/TrustedBy";
 import ServicesSection from "@/components/ServicesSection";
-import ProjectsSection from "@/components/ProjectsSection";
-import WhyChooseUs from "@/components/WhyChooseUs";
-import ImpactAndGrowth from "@/components/ImpactAndGrowth";
-import GallerySection from "@/components/GallerySection";
-import FloatingContact from "@/components/FloatingContact";
+
+const ProjectsSection = dynamic(() => import("@/components/ProjectsSection"));
+const WhyChooseUs = dynamic(() => import("@/components/WhyChooseUs"));
+const ImpactAndGrowth = dynamic(() => import("@/components/ImpactAndGrowth"));
+const GallerySection = dynamic(() => import("@/components/GallerySection"));
+const FloatingContact = dynamic(() => import("@/components/FloatingContact"));
 
 export default function Home() {
   return (

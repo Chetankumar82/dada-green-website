@@ -200,8 +200,7 @@ export default function GallerySection() {
                   src={currentPhoto.src}
                   alt=""
                   fill
-                  priority
-                  unoptimized
+                  sizes="160px"
                   className="object-cover blur-2xl scale-110 opacity-35 select-none pointer-events-none"
                   aria-hidden="true"
                 />
@@ -211,10 +210,8 @@ export default function GallerySection() {
                   src={currentPhoto.src}
                   alt={currentPhoto.alt}
                   fill
-                  priority
-                  unoptimized
                   className="object-contain z-10 select-none pointer-events-none"
-                  sizes="(max-width: 768px) 100vw, 1400px"
+                  sizes="(max-width: 768px) 100vw, 1280px"
                 />
 
                 {/* Subtle top fullscreen button */}
@@ -302,8 +299,7 @@ export default function GallerySection() {
                       src={item.src}
                       alt={item.alt}
                       fill
-                      unoptimized
-                      sizes="120px"
+                      sizes="96px"
                       className="object-cover"
                     />
                     {isActive && (
@@ -362,9 +358,8 @@ export default function GallerySection() {
                 src={currentPhoto.src}
                 alt={currentPhoto.alt}
                 fill
-                unoptimized
                 className="object-contain"
-                sizes="1400px"
+                sizes="(max-width: 1024px) 100vw, 1152px"
               />
             </div>
 

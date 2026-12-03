@@ -449,7 +449,6 @@ export default function AboutPage() {
                         src={leader.photo}
                         alt={leader.name}
                         fill
-                        unoptimized
                         sizes="96px"
                         className="object-cover object-top"
                       />

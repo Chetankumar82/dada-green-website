@@ -91,8 +91,9 @@ export default function Hero() {
                     alt="Dada Green E-Mobility"
                     width={48}
                     height={48}
+                    sizes="48px"
+                    priority
                     className="object-contain"
-                    unoptimized
                   />
                 </div>
                 <div>
